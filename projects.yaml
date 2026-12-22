@@ -124,6 +124,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: Desmath3/MyPropEdge-MCP
+    description: >-
+      Hosted remote MCP server for read-only prop-firm research across challenge
+      rules, payout costs, drawdowns, refunds, consistency rules, reset times,
+      and pass-risk scenarios. Public research tools need no credential; optional
+      OAuth or API key unlocks private account features. The repository holds the
+      MIT connector and metadata; the hosted server is proprietary.
+    category: finance-and-fintech
   - github_id: ltt2003m-hash/thermal-engineering-mcp
     description: >-
       Zero-dependency Python STDIO MCP server for DN25-DN300 5-standard flange
